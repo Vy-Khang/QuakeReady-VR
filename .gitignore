@@ -1,0 +1,48 @@
+# Unity (made again by Unity when the project is opened)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# code editors
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# builds and exports
+*.apk
+*.aab
+*.unitypackage
+*.zip
+sysinfo.txt
+crashlytics-build.properties
+/QuakeReady_Export/
+
+# development helper of the editor (not part of the game)
+/ClaudeJobs/
+/Assets/ClaudeBridge/
+/Assets/ClaudeBridge.meta
+/README.txt
