@@ -81,6 +81,8 @@ Acts 2 and 3 are in the project as the keyboard + mouse versions.
 | Chen | 1113743 | Gameplay and UI |
 | 温子健 | 1133576 | Research, sound and testing |
 
+## The Video Link: https://youtu.be/q0IEG1Xq6s8
+
 ## Credits
 
 - Unity XR Interaction Toolkit 3.7 (Starter Assets, XR Interaction Simulator), OpenXR Plugin, XR Plug-in Management, TextMesh Pro
